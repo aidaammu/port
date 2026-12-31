@@ -517,70 +517,6 @@ h2 span {
   animation: orbit 36s linear infinite reverse;
 }
 
-/* Floating Stat Badges */
-.floating-badge {
-  position: absolute;
-  z-index: 3;
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  padding: 11px 16px;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  box-shadow: 0 14px 34px rgba(15, 27, 45, 0.1);
-  transition: transform 0.35s var(--ease);
-}
-
-.floating-badge:hover {
-  transform: translateY(-4px);
-}
-
-.badge-top {
-  top: 44px;
-  right: -6px;
-  animation: float-y 5.5s ease-in-out infinite;
-}
-
-.badge-bottom {
-  bottom: 42px;
-  left: -10px;
-  animation: float-y 6.2s ease-in-out 0.8s infinite;
-}
-
-.badge-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background: var(--blue-soft);
-  color: var(--blue);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-
-.badge-icon svg {
-  width: 18px;
-  height: 18px;
-}
-
-.floating-badge strong {
-  display: block;
-  font-family: "Manrope", sans-serif;
-  font-size: 0.86rem;
-  font-weight: 800;
-  color: var(--ink);
-  line-height: 1.2;
-}
-
-.floating-badge small {
-  display: block;
-  font-size: 0.73rem;
-  color: var(--muted);
-  margin-top: 2px;
-}
-
 /* Hero Footer Strip */
 .hero-foot {
   display: flex;
@@ -1806,21 +1742,6 @@ h2 span {
   .decor-two {
     width: 355px;
     height: 355px;
-  }
-
-  .floating-badge {
-    padding: 8px 12px;
-    gap: 8px;
-  }
-
-  .badge-top {
-    top: 22px;
-    right: 0;
-  }
-
-  .badge-bottom {
-    bottom: 20px;
-    left: 0;
   }
 
   .hero-foot {
