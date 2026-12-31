@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aida K.S. — 3rd Year BCA Student, Aspiring Data Analyst, and AI Enthusiast. Explore skills, projects, education, experience, and achievements.">
+  <meta name="author" content="Aida K.S.">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:title" content="Aida K.S. | Data Analytics &amp; AI Portfolio">
+  <meta property="og:description" content="3rd Year BCA Student | Aspiring Data Analyst | AI Enthusiast. Explore projects in Python, Data Analytics, Machine Learning, and Generative AI.">
+  <meta property="og:type" content="website">
+  <title>Aida K.S. | Data Analytics &amp; AI Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Aida K.S. Home">
+        Aida K.S<span>.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#achievements">Achievements</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-bg-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill hero-animate" style="--delay: 0s">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>3rd Year BCA Student | Aspiring Data Analyst | AI Enthusiast</span>
+          </div>
+
+          <h1 class="hero-title hero-animate" style="--delay: 0.08s">
+            Hi, I’m <span class="text-accent">Aida K.S.</span><br>
+            Turning <span class="text-accent">Data</span> into Insight.<br>
+            Exploring <span class="text-accent">AI</span>.
+          </h1>
+
+          <p class="hero-text hero-animate" style="--delay: 0.16s">
+            I’m a 3rd-year BCA student passionate about <strong>Data Analytics</strong>, <strong>Python</strong>, and <strong>Artificial Intelligence</strong>. I enjoy transforming raw data into meaningful insights and building practical projects with emerging technologies.
+          </p>
+
+          <div class="hero-actions hero-animate" style="--delay: 0.24s">
+            <a class="button primary" href="#projects">
+              <span>Explore My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a class="button secondary" href="#contact">
+              <span>Contact Me</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+          </div>
+
+          <div class="social-links hero-animate" style="--delay: 0.32s">
+            <a href="https://www.linkedin.com/in/aida-ks-711aa231a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/aidaammu" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="mailto:aidaks066@gmail.com" aria-label="Email Aida K.S.">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>aidaks066@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-animate" style="--delay: 0.18s">
+          <div class="decor decor-one" aria-hidden="true"></div>
+          <div class="decor decor-two" aria-hidden="true"></div>
+
+          <div class="photo-frame">
+            <img
+              class="profile-photo"
+              src="profile-photo.webp"
+              alt="Professional portrait of Aida K.S."
+              width="360"
+              height="410"
+              fetchpriority="high"
+            >
+          </div>
+
+          <div class="floating-badge badge-top">
+            <span class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </span>
+            <div>
+              <strong>AI &amp; Data</strong>
+              <small>Python · Power BI · RAG</small>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <span class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+            </span>
+            <div>
+              <strong>90.4% Score</strong>
+              <small>BCA · 3rd Year</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-foot hero-animate" style="--delay: 0.38s">
+        <span>KOTTAYAM, KERALA, INDIA</span>
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+          <span>SCROLL TO EXPLORE</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+        </a>
+        <span>PORTFOLIO · 2026</span>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="container section-grid">
+        <div class="section-sticky reveal">
+          <p class="section-label">01 / ABOUT ME</p>
+          <h2>Learning, building<br>and <span>growing.</span></h2>
+          <p class="section-subtitle">Bridging academic foundations with real-world data analytics and intelligent systems.</p>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="large-copy">
+            I’m currently pursuing a <span class="keyword">Bachelor of Computer Applications (BCA)</span> at <strong>Assumption College, Changanassery</strong>, affiliated with Mahatma Gandhi University.
+          </p>
+          <p>
+            My core interests lie in <span class="keyword">Python programming</span>, <span class="keyword">Data Analytics</span>, and <span class="keyword">Artificial Intelligence</span>. Through coursework, internships, and hands-on capstone projects, I am strengthening my ability to analyze information, uncover actionable patterns, and design practical applications that solve real-world problems.
+          </p>
+          <p>
+            Beyond technical skills, I value clear communication, structured problem-solving, and collaborative leadership — qualities I’ve actively developed through student governance, anchoring, and team-driven projects. My goal is to grow into a versatile <strong>Data Analyst &amp; AI practitioner</strong> who builds trustworthy, impact-focused solutions.
+          </p>
+
+          <div class="stats-grid reveal-stagger">
+            <div class="stat-card">
+              <strong data-count="90.4" data-suffix="%">90.4%</strong>
+              <span>Overall Academic Score</span>
+            </div>
+            <div class="stat-card">
+              <strong>2028</strong>
+              <span>Expected Graduation</span>
+            </div>
+            <div class="stat-card">
+              <strong>AI + Data</strong>
+              <span>Core Focus Areas</span>
+            </div>
+            <div class="stat-card">
+              <strong data-count="4" data-suffix="+">4+</strong>
+              <span>Hands-On Projects</span>
+            </div>
+          </div>
+
+          <p class="small-note">Academic score shown as provided; currently completing the remaining semesters of BCA.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-label">02 / SKILLS</p>
+            <h2>Capabilities &amp; <span>toolkit.</span></h2>
+          </div>
+          <p class="section-intro">Core competencies across programming, analytics, artificial intelligence, development tools, and professional collaboration.</p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category" id="skillFilters">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Categories</button>
+          <button class="filter-btn" data-filter="programming" role="tab" aria-selected="false">Programming</button>
+          <button class="filter-btn" data-filter="analytics" role="tab" aria-selected="false">Data Analytics</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Artificial Intelligence</button>
+          <button class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Tech</button>
+          <button class="filter-btn" data-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+        </div>
+
+        <div class="skill-groups reveal-stagger" id="skillGrid">
+          <!-- Programming Languages -->
+          <article class="skill-card" data-category="programming">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <span class="skill-count">4 Skills</span>
+            </div>
+            <h3>Programming Languages</h3>
+            <p class="skill-desc">Foundational languages for scripting, querying data, and structuring web interfaces.</p>
+            <div class="tags">
+              <span class="tag-featured">Python</span>
+              <span class="tag-featured">SQL</span>
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <!-- Data Analytics -->
+          <article class="skill-card" data-category="analytics">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+              </div>
+              <span class="skill-count">4 Skills</span>
+            </div>
+            <h3>Data Analytics</h3>
+            <p class="skill-desc">Exploring datasets, building dashboards, and turning raw numbers into business insights.</p>
+            <div class="tags">
+              <span class="tag-featured">Data Analytics</span>
+              <span class="tag-featured">Power BI</span>
+              <span class="tag-featured">AI-Integrated Power BI</span>
+              <span>Microsoft Excel</span>
+            </div>
+          </article>
+
+          <!-- Artificial Intelligence -->
+          <article class="skill-card" data-category="ai">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"></path><circle cx="12" cy="12" r="2"></circle></svg>
+              </div>
+              <span class="skill-count">7 Skills</span>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p class="skill-desc">Building predictive models, document-grounded assistants, and tool-using AI agents.</p>
+            <div class="tags">
+              <span class="tag-featured">Generative AI</span>
+              <span class="tag-featured">RAG</span>
+              <span class="tag-featured">Machine Learning</span>
+              <span>Scikit-learn</span>
+              <span>Gemini</span>
+              <span>MCP</span>
+              <span>ChatGPT</span>
+            </div>
+          </article>
+
+          <!-- Tools & Technologies -->
+          <article class="skill-card" data-category="tools">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <span class="skill-count">4 Skills</span>
+            </div>
+            <h3>Tools &amp; Technologies</h3>
+            <p class="skill-desc">Frameworks and platforms used to develop, version, and ship practical applications.</p>
+            <div class="tags">
+              <span class="tag-featured">Django</span>
+              <span>React.js</span>
+              <span>GitHub</span>
+              <span>Excel Trackers</span>
+            </div>
+          </article>
+
+          <!-- Soft Skills -->
+          <article class="skill-card" data-category="soft">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <span class="skill-count">5 Skills</span>
+            </div>
+            <h3>Soft Skills</h3>
+            <p class="skill-desc">Interpersonal strengths honed through student leadership, stage hosting, and team collaboration.</p>
+            <div class="tags">
+              <span class="tag-featured">Communication</span>
+              <span>Anchoring</span>
+              <span>Teamwork</span>
+              <span>Time Management</span>
+              <span>Reading</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-label">03 / SELECTED WORK</p>
+            <h2>Projects &amp; <span>experiments.</span></h2>
+          </div>
+          <p class="section-intro">Practical applications spanning machine learning, generative AI, agentic workflows, and business data analytics.</p>
+        </div>
+
+        <!-- Project Filter Tabs -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by domain" id="projectFilters">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects (4)</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">Generative AI &amp; Agents</button>
+          <button class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Machine Learning</button>
+          <button class="filter-btn" data-filter="analytics" role="tab" aria-selected="false">Data Analytics</button>
+        </div>
+
+        <div class="project-grid reveal-stagger" id="projectGrid">
+          <!-- Project 01 -->
+          <article class="project-card" data-category="ml">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <div class="project-meta">
+                <span class="project-type">Machine Learning · Web</span>
+                <span class="project-status ongoing">Ongoing</span>
+              </div>
+            </div>
+            <h3>Churn Pulse AI</h3>
+            <p>A customer churn analysis and prediction project designed to identify customers who may leave a service and help businesses understand retention risks.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>Scikit-learn</span>
+              <span>Machine Learning</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-link pending">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>In Development · Repository coming soon</span>
+              </span>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <div class="project-meta">
+                <span class="project-type">Generative AI · RAG</span>
+                <span class="project-status completed">Completed</span>
+              </div>
+            </div>
+            <h3>NFIT Campus Help Desk AI</h3>
+            <p>A document-grounded assistant that answers campus questions using official institute documents and provides source file and page references.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Gemini</span>
+              <span>RAG</span>
+              <span>AI</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/aidaammu/genai-nexas-m2-capstone-aida" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>View GitHub Repository</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card" data-category="ai">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <div class="project-meta">
+                <span class="project-type">AI Agents · MCP</span>
+                <span class="project-status completed">Completed</span>
+              </div>
+            </div>
+            <h3>Veldra Incident Response Agent</h3>
+            <p>An MCP-powered incident response assistant for investigating operational issues, inspecting metrics and logs, and following safety guardrails.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>MCP</span>
+              <span>Gemini</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/aidaammu/genai-nexas-capstone2-aida" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>View GitHub Repository</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card" data-category="analytics">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <div class="project-meta">
+                <span class="project-type">Data Analytics</span>
+                <span class="project-status completed">Completed</span>
+              </div>
+            </div>
+            <h3>Global Sales Data</h3>
+            <p>A sales data analytics project focused on exploring business performance and presenting clear, actionable insights from sales information.</p>
+            <div class="tags">
+              <span>Excel</span>
+              <span>Data Analytics</span>
+              <span>Power BI</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/aidaammu/Data_Analytics_Internship" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                <span>View GitHub Repository</span>
+                <span class="link-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+      <div class="container section-grid">
+        <div class="section-sticky reveal">
+          <p class="section-label">04 / EDUCATION</p>
+          <h2>Academic <span>journey.</span></h2>
+          <p class="section-subtitle">Strong academic consistency building up to specialized computer applications and data studies.</p>
+        </div>
+
+        <div class="timeline reveal-stagger">
+          <article class="timeline-card featured">
+            <div class="timeline-header">
+              <span class="timeline-date">Currently Pursuing · Expected 2028</span>
+              <span class="pill-badge">Current</span>
+            </div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="timeline-org">Assumption College, Changanassery · Mahatma Gandhi University</p>
+            <div class="timeline-highlights">
+              <span class="highlight-chip">90.4% Overall Academic Score</span>
+              <span class="highlight-chip">3rd Year Student</span>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-date">Higher Secondary · Class XII</span>
+            </div>
+            <h3>Ossanam School, Kattappana</h3>
+            <div class="timeline-highlights">
+              <span class="highlight-chip">80% Score</span>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-date">Secondary · Class X</span>
+            </div>
+            <h3>St. Thomas School, Attappalam</h3>
+            <div class="timeline-highlights">
+              <span class="highlight-chip">95% Score</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+      <div class="container section-grid">
+        <div class="section-sticky reveal">
+          <p class="section-label">05 / EXPERIENCE</p>
+          <h2>Internships &amp; <span>practical work.</span></h2>
+          <p class="section-subtitle">Applying classroom learning in structured industry training and hands-on problem solving.</p>
+        </div>
+
+        <div class="timeline reveal-stagger">
+          <article class="timeline-card featured">
+            <div class="timeline-header">
+              <span class="timeline-date">Summer Internship</span>
+              <span class="pill-badge">Internship</span>
+            </div>
+            <h3>Data Analytics Intern</h3>
+            <p class="timeline-org">Luminar Technolab, Kochi</p>
+            <p class="timeline-desc">
+              Completed hands-on training and real-world project work involving Python, SQL, and AI-integrated Power BI to analyze business datasets and visualize key performance trends.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>AI-Integrated Power BI</span>
+              <span>Data Analytics</span>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <span class="timeline-date">Practical Work</span>
+              <span class="pill-badge subtle">Applied Project</span>
+            </div>
+            <h3>IT Help Desk Using Excel</h3>
+            <p class="timeline-org">Independent Practical Implementation</p>
+            <p class="timeline-desc">
+              Built a structured Excel-based IT help desk tracker to organize support requests, log issue details, and monitor resolution progress cleanly.
+            </p>
+            <div class="tags">
+              <span>Microsoft Excel</span>
+              <span>Data Organization</span>
+              <span>Issue Tracking</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="section-label">06 / ACHIEVEMENTS &amp; CERTIFICATIONS</p>
+            <h2>Certifications, leadership &amp; <span>milestones.</span></h2>
+          </div>
+          <p class="section-intro">Formal certifications, university leadership roles, and academic milestones that reflect continuous growth.</p>
+        </div>
+
+        <div class="achievements-grid reveal-stagger">
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+              </div>
+              <span class="achievement-tag">Certification</span>
+            </div>
+            <h3>Data Analyst Certification</h3>
+            <p class="achievement-org">Luminar Technolab</p>
+            <p>Completed professional training and certification covering Python, SQL, and AI-integrated Power BI for end-to-end data analytics.</p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4z"></path></svg>
+              </div>
+              <span class="achievement-tag">Technical Program</span>
+            </div>
+            <h3>Diploma in Artificial Intelligence</h3>
+            <p class="achievement-org">Diploma Course</p>
+            <p>Comprehensive diploma program covering Artificial Intelligence foundations, practical implementation with Python, and ChatGPT workflows.</p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+              </div>
+              <span class="achievement-tag">Leadership · Certified</span>
+            </div>
+            <h3>University Union Councillor</h3>
+            <p class="achievement-org">Mahatma Gandhi University Representation</p>
+            <p>Served as a University Union Councillor and received an official certificate in recognition of leadership, service, and contributions.</p>
+          </article>
+
+          <article class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <span class="achievement-tag">Leadership</span>
+            </div>
+            <h3>Students’ Union Member</h3>
+            <p class="achievement-org">Assumption College, Changanassery</p>
+            <p>Active member of the Students’ Union, collaborating on campus initiatives, student representation, and event coordination.</p>
+          </article>
+
+          <article class="achievement-card highlight-card">
+            <div class="achievement-top">
+              <div class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <span class="achievement-tag">Academic Achievement</span>
+            </div>
+            <h3>Consistent Academic Distinction</h3>
+            <p class="achievement-org">BCA (90.4%) · Class X (95%)</p>
+            <p>Maintained strong academic standing throughout schooling and undergraduate studies while actively pursuing technical projects and campus leadership.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="section-label">07 / CONTACT</p>
+          <h2>Let’s connect<br>and <span>collaborate.</span></h2>
+          <p class="contact-lead">
+            I’m always glad to connect with recruiters, mentors, and fellow learners to explore internships, data analytics projects, and AI opportunities.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-item-label">Email</span>
+                <a href="mailto:aidaks066@gmail.com">aidaks066@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" id="copyEmailBtn" data-copy="aidaks066@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <a class="contact-item contact-item-link" href="https://www.linkedin.com/in/aida-ks-711aa231a/" target="_blank" rel="noopener noreferrer">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-item-label">LinkedIn</span>
+                <span>linkedin.com/in/aida-ks-711aa231a</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a class="contact-item contact-item-link" href="https://github.com/aidaammu" target="_blank" rel="noopener noreferrer">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </div>
+              <div class="contact-item-body">
+                <span class="contact-item-label">GitHub</span>
+                <span>github.com/aidaammu</span>
+              </div>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" action="https://formspree.io/f/xnpvrzyd" method="POST" novalidate>
+            <h3>Send a Message</h3>
+            <p class="form-subtitle">Fill out the form below to send a message directly to my inbox.</p>
+
+            <!-- Formspree spam protection honeypot -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Jane Doe" required autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Your Email</label>
+                <input type="email" id="contactEmail" name="email" placeholder="jane@example.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Internship / Collaboration / Opportunity" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Hi Aida, I'd love to connect regarding..." required></textarea>
+            </div>
+
+            <button type="submit" class="button light-button form-submit">
+              <span>Send Message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Elegant Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#home">Aida K.S<span>.</span></a>
+        <p>© <span id="year"></span> Aida K.S. · Designed with curiosity in Kerala.</p>
+      </div>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/aida-ks-711aa231a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://github.com/aidaammu" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="mailto:aidaks066@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+        </a>
+      </div>
+
+      <a class="back-to-top" href="#home" aria-label="Back to top">
+        <span>Back to top</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
